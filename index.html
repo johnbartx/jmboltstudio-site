@@ -73,6 +73,7 @@ p{margin:0}
 .jeu p{color:var(--metal);font-size:16px}
 .jeu .lien{margin-top:auto;padding-top:8px;font:500 13px/1 var(--f-titre);letter-spacing:.14em;text-transform:uppercase;color:var(--bleu-clair)}
 .jeu.secret .visuel{display:grid;place-items:center;background:repeating-linear-gradient(135deg,var(--carbone) 0 14px,#08090b 14px 28px)}
+.jeu.rembobine .rew{font:800 clamp(56px,9vw,96px)/1 var(--f-titre);color:var(--bleu-clair);letter-spacing:-.08em;text-shadow:0 0 18px rgba(31,107,255,.45)}
 .jeu.secret .visuel img{width:64px;opacity:.35;filter:grayscale(1);mix-blend-mode:screen}
 @media (max-width:820px){.jeux{grid-template-columns:1fr}}
 
@@ -164,12 +165,12 @@ body{margin:0}
           <span class="lien">verandaquest.jmboltstudio.com →</span>
         </div>
       </a>
-      <div class="jeu secret">
-        <div class="visuel"><img src="img/eclair.jpg" alt=""></div>
+      <div class="jeu secret rembobine">
+        <div class="visuel"><span class="rew" aria-hidden="true">&#9664;&#9664;</span></div>
         <div class="corps">
-          <div class="meta"><span>Bientôt</span></div>
-          <h3>Projet secret</h3>
-          <p>Le prochain jeu du studio. On n'en dit pas plus pour l'instant.</p>
+          <div class="meta"><span class="vif">En développement</span><span>PC</span><span>3D</span></div>
+          <h3>Rembobine !</h3>
+          <p>Une aventure comique en 3D où le héros peut revenir quelques secondes en arrière pour rejouer une situation autrement. Une galère, une seule bonne solution : à toi de la trouver.</p>
         </div>
       </div>
     </div>
